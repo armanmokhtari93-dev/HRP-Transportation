@@ -1,0 +1,74 @@
+HRP-Transportation
+General Mokhtari Premium Transport
+
+A cinematic and immersive public transportation system for FiveM servers using QBCore.
+Designed for multiplayer roleplay with shared transport, AI-driven routes, configurable stops, and smooth gameplay integration.
+
+✨ Features
+🎬 Cinematic bus transport experience
+🚌 Multiplayer shared transportation
+🤖 AI-driven driving routes
+📍 Fully configurable bus stops
+⚙️ Easy configuration through config.lua
+🔗 Seamless QBCore integration
+⛽ Fuel support with qb-fuel
+🎯 Target interactions using qb-target
+📋 Menu support with qb-menu
+📦 Dependencies
+
+Make sure the following resources are installed and running:
+
+qb-core
+qb-target
+qb-menu
+qb-fuel
+🚀 Installation
+Download or clone the resource
+Place the folder into your server's resources directory
+
+Rename the folder if needed:
+
+HRP_transportation
+
+Add this to your server.cfg:
+
+ensure HRP_transportation
+
+Configure the resource inside:
+
+config.lua
+⚙️ Configuration
+
+All main settings can be customized inside:
+
+config.lua
+
+You can configure:
+
+Bus stops
+Routes
+NPC behavior
+Prices
+Vehicle settings
+Timing and delays
+
+🧩 Framework Support
+
+Currently supported:
+QBCORE
+
+Bus routes
+Cinematic cameras
+Passenger system
+UI interactions
+
+📜 License
+
+This project is released under the MIT License.
+You are free to use, modify, and distribute it.
+
+👤 Author
+
+General Mokhtari
+
+If you use this resource, credit is appreciated ❤️
